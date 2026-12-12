@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#101321">
-<title>for bubuy ♡</title>
+<title>your special day ♡</title>
 <style>
 :root{--bg:#101321;--pink:#f3b8ca;--pink2:#ffdce6;--ink:#f9edf2;--muted:#c9bac8}
 *{box-sizing:border-box}
@@ -61,7 +61,7 @@ footer{font:10px Arial,sans-serif;color:#9e91a1;letter-spacing:1px;text-align:ce
     <div class="env-flap"></div>
   </div>
   <button id="startBtn">buka surat ♡</button>
-  <p class="small" id="openingHint">ada sesuatu yang mau aku ceritain</p>
+  <p class="small" id="openingHint"> untuk kesayangan akuu</p>
 </section>
 
 <section id="firstStory" class="hidden">
@@ -111,13 +111,16 @@ const wait=ms=>new Promise(resolve=>setTimeout(resolve,ms));
 const intro=[
 "Selamat bertambah usia untuk seseorang yang sudah menjadi bagian dari baaaaaanyak cerita dalam hidup akuu",
 "semoga..",
-"di usia yang baru ini, ada lebih baaaaaaanyak hal baik yang datang",
+"di usia yang baru ini" 
+"ada lebih baaaaaaanyak hal baik yang datang",
 "semoga..",
-"hal-hal yang selama ini bubuy usahakan satu per satu menemukan jalan",
+"hal-hal yang selama ini bubuy usahakan" 
+"satu per satu menemukan jalan",
 "one day..",
 "kalau bubuy udah jadi ceo",
 "terus bubuy buka toko",
-"aku bakal jadi orang yang pertama dateng tapi aku mau pesen ke ceo nya langsung",
+"aku bakal jadi orang yang pertama dateng"
+"tapi aku mau pesen ke ceo nya langsung",
 "terus bilang gini",
 "can I order one large kiss with an extra looooong hug and a side of love, please?",
 "hehehee",
@@ -128,8 +131,14 @@ const intro=[
 "you will always be my favorite personnn",
 "beli obat rasa lemon..",
 "No matter what, you're my forever person!!!",
-"indonesia itu minim kosakata ya buy",
-"beberapa kata kaya cakep, indah, menawan, mempesona itu bisa disingkat jadi kamu..",
+"indonesia itu minim kosakata ya buy?",
+"beberapa kata kaya"
+"cakep", 
+"indah", 
+"menawan", 
+"mempesona"
+"itu bisa disingkat jadi"
+"kamu..",
 "kalau dipikir-pikir..",
 "dari sekian banyak orang yang bisa aku temui",
 "ternyata semesta mempertemukan aku dengan seseorang seperti langit..",
@@ -138,16 +147,22 @@ const intro=[
 "bahkan kehadirannya buat hari-hari ku cerah",
 "meski terkadang hanya bisa kunikmati dari kejauhan",
 "dan seperti langit, dia tak harus selalu cerah",
-"ada kalanya mendung, ada kalanya kelabu",
-"tapi bagi aku langit tetap indah, bahkan saat warnanya tak lagi biru..",
+"ada kalanya mendung"
+"ada kalanya kelabu"
+"tapi bagi aku langit tetap indah"
+"bahkan saat warnanya tak lagi biru..",
 "terkadang ada satu hal yang buat aku sedih..",
 "langit yang begitu dekat dengan pandanganku ternyata begitu jauh untuk aku gapai",
 "tapi satu hal yang pasti..",
-"aku seneng bisa mengenal bubuy sejauh ini.. seneng bisa jadi bagian dari hari-hari bubuy..",
+"aku seneng bisa mengenal bubuy sejauh ini.." 
+"seneng bisa jadi bagian dari hari-hari bubuy..",
 "mengenal hal-hal kecil tentang bubuy..",
-"dan punya begitu banyak kenangan yang sekarang bisa kita sebut.. cerita kita",
+"dan punya begitu banyak kenangan yang sekarang bisa kita sebut.."
+"cerita kita",
 "buy?",
-"kalau nanti.. badainya sebesar raksasa, kita buat payung sebesar antariksa ya?"
+"kalau nanti.."
+"badainya sebesar raksasa"
+"kita buat payung sebesar antariksa ya?"
 ];
 const poem=[
 "Siapa sangka kita akan sampai sejauh ini?","dari pertemuan yang tak pernah ku prediksi","menjadi dua hati yang saling mengisi","dan sebuah cerita yang ingin terus kujalani",
@@ -158,7 +173,7 @@ const poem=[
 "Aku tahu, tak semua hal mudah untuk diceritakan","tak semua luka bisa begitu saja diungkapkan","namun jika dunia terasa terlalu berat untuk kau hadapi","jangan lupa, ada aku yang ingin kau ajak berbagi",
 "Pernah pula ada masa yang begitu berbeda","ketika sehat bukan lagi hal yang sederhana","hari-hari itu menjadi bagian paling berat dalam cerita","dan diam-diam namamu selalu kuselipkan dalam doa",
 "Masih kuingat saat kabar itu datang menyapa","ada sesak yang tak bisa kujelaskan lewat kata","rasanya ingin selalu berada di dekatmu saja","memastikan kau tak melewati semuanya sendirian di sana",
-"Sejak hari itu, ada doa yang tak pernah lupa kupinta","agar esok membawakan kabar yang lebih baik dari sebelumnya","agar segala yang terasa berat segera menemukan akhirnya","dan agar kau kembali tersenyum seperti sedia kala",
+"Sejak hari itu", "ada doa yang tak pernah lupa kupinta","agar esok membawakan kabar yang lebih baik dari sebelumnya","agar segala yang terasa berat segera menemukan akhirnya","dan agar kau kembali tersenyum seperti sedia kala",
 "kini.. melihatmu kembali baik-baik saja","ada syukur yang tak cukup terucap lewat kata","semoga hari-hari baik selalu menyertaimu ke mana saja","sebab melihatmu bahagia adalah salah satu yang ingin kupunya",
 "Dan jika nanti musim kembali berubah","jika langkahmu melemah atau dunia terasa tak ramah","jangan takut untuk datang dengan segala resah","sebab aku tak hanya ingin ada saat semuanya indah",
 "Aku tak pernah meminta kisah tanpa air mata","tak pula berharap kita selalu baik-baik saja","aku hanya ingin tetap menjadi bagian dari ceritamu","dengan segala kurang dan lebihmu",
@@ -212,7 +227,7 @@ $('openPoem').addEventListener('click',()=>{
 $('poemNext').addEventListener('click',()=>{if(!typing)showPoemLine();});
 $('loveBtn').addEventListener('click',()=>{
   for(let i=0;i<42;i++){const h=document.createElement('div');h.className='heart';h.textContent=['♡','♥','❤'][i%3];h.style.left=Math.random()*100+'vw';h.style.fontSize=(16+Math.random()*22)+'px';h.style.animationDelay=(Math.random()*.9)+'s';document.body.appendChild(h);setTimeout(()=>h.remove(),4500);}
-  $('loveBtn').textContent='sending all my love ♡';
+  $('loveBtn').textContent='love you too♡';
 });
 </script>
 </body>
